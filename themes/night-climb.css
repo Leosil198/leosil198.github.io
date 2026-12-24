@@ -1,0 +1,49 @@
+/* NIGHT CLIMB: the default. Any setting another theme leaves out
+   falls back to the value here, so don't delete lines from this file. */
+:root,
+[data-theme="night-climb"] {
+  /* Sky. It fades from "base" to "summit" as you climb. */
+  --base-top: #0b1430;
+  --base-horizon: #34487a;
+  --summit-top: #141034;
+  --summit-horizon: #a4566a;
+  --stars: 0.8;                 /* 0 = none, 1 = bright */
+
+  /* Your own background picture instead of the drawn sky:
+     url("../images/my-sky.jpg")  */
+  --backdrop-image: none;
+
+  /* Mountain, far to near */
+  --ridge-far: #2c3c69;
+  --peak-light: #45578c;
+  --peak-shade: #1f2c55;
+  --peak-snow: #a9b8dc;
+  --ridge-mid: #17213f;
+  --ridge-near: #0b1226;
+
+  /* Rope */
+  --rope: #e0a04c;
+  --rope-fleck: #6d2f3f;
+
+  /* Cards */
+  --card-back: #1a2750;
+  --card-line: #8093c9;
+  --card-edge: #cfd8ee;
+  --glow: #ffcf8a;
+
+  /* Words and buttons */
+  --text: #e9edf8;
+  --text-dim: #b4bfdc;
+  --accent: #f0b566;
+  --accent-text: #1c1430;
+  --panel: #121b38;
+
+  --font-display: "Grenze Gotisch", serif;
+  --font-body: "Grenze", Georgia, serif;
+  --title-scale: 1;             /* shrink the big title for wide fonts */
+
+  /* snow, rain, embers or none */
+  --weather: snow;
+  --weather-color: #dfe8ff;
+  --weather-amount: 45;         /* 0 to 200 */
+}

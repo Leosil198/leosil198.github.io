@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night-climb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ascent</title>
+<!-- Asks search engines not to list the site. Delete this line if you want to be found. -->
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="themes/night-climb.css">
+<link rel="stylesheet" href="engine/style.css">
+</head>
+<body>
+
+<div class="scene" aria-hidden="true">
+  <div class="sky sky-base"></div>
+  <div class="sky sky-summit"></div>
+  <canvas class="stars"></canvas>
+  <div class="backdrop"></div>
+  <svg class="ridges" preserveAspectRatio="none"></svg>
+  <div class="dim"></div>
+  <canvas class="weather"></canvas>
+</div>
+
+<header class="bar">
+  <a class="bar-title" href="#" data-go="base"></a>
+  <p class="bar-count" hidden></p>
+  <div class="theme-picker">
+    <button type="button" class="theme-button" aria-expanded="false" aria-controls="theme-menu">Theme</button>
+    <div id="theme-menu" class="theme-menu" hidden></div>
+  </div>
+</header>
+
+<nav class="altimeter" aria-label="Stages of the climb"></nav>
+
+<main class="mountain">
+  <svg class="rope" aria-hidden="true"></svg>
+  <section class="hero" data-altitude="0">
+    <div class="hero-words">
+      <h1></h1>
+      <p class="hero-intro"></p>
+    </div>
+    <div class="hero-count">
+      <p class="count-label"></p>
+      <p class="count-clock" role="timer" aria-live="off"></p>
+      <p class="count-date"></p>
+      <button type="button" class="climb" data-go="newest"></button>
+      <p class="hero-tally"></p>
+    </div>
+  </section>
+</main>
+
+<dialog class="overlay" aria-labelledby="overlay-name">
+  <div class="overlay-scroll">
+    <div class="overlay-picture"></div>
+    <article class="overlay-words">
+      <header>
+        <h2 id="overlay-name"></h2>
+        <p class="overlay-subtitle"></p>
+      </header>
+      <div class="overlay-body"></div>
+      <footer class="overlay-foot">
+        <button type="button" class="step" data-step="-1">Previous card</button>
+        <button type="button" class="step" data-step="1">Next card</button>
+      </footer>
+    </article>
+  </div>
+  <button type="button" class="overlay-close">Close</button>
+</dialog>
+
+<div class="toast" role="status"></div>
+<noscript><p style="position:fixed;inset:auto 1rem 1rem;color:#fff">This page needs JavaScript to hang the cards.</p></noscript>
+
+<!-- Lets card files add themselves to the deck -->
+<script>
+  window.DECK = []; window.DECK_FILES = [];
+  function addCards(cards) {
+    window.DECK.push.apply(window.DECK, cards);
+    window.DECK_FILES.push(document.currentScript.getAttribute("src"));
+  }
+</script>
+
+<!-- ===== Your content. Add another card file by adding another line here. ===== -->
+<script src="content/settings.js"></script>
+<script src="content/cards-major.js" data-cards></script>
+<script src="content/cards-minor.js" data-cards></script>
+
+<!-- ===== The engine. You shouldn't need to touch these. ===== -->
+<script src="engine/blocks.js"></script>
+<script src="engine/scenery.js"></script>
+<script src="engine/app.js"></script>
+</body>
+</html>

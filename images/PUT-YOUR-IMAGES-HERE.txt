@@ -1,0 +1,12 @@
+Name a picture after its card's id and it shows up by itself:
+
+  the-fool.jpg
+  the-high-priestess.png
+  ace-of-cups.webp
+
+The ids are in content/cards-major.js and content/cards-minor.js.
+Use lowercase names and hyphens. ".JPG" and ".jpg" count as different
+files once the site is online.
+
+Cards are 7:12, so about 840 x 1440 pixels is a good size.
+Keep each file under about 500 KB so the page stays quick.

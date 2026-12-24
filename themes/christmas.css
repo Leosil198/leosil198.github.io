@@ -1,0 +1,33 @@
+[data-theme="christmas"] {
+  --base-top: #07211f;
+  --base-horizon: #2c6256;
+  --summit-top: #0d1c33;
+  --summit-horizon: #b0713f;
+  --stars: 1;
+
+  --ridge-far: #24534b;
+  --peak-light: #4d7f78;
+  --peak-shade: #1b403c;
+  --peak-snow: #e3efec;
+  --ridge-mid: #11322d;
+  --ridge-near: #081b18;
+
+  /* candy-cane rope */
+  --rope: #d23a3f;
+  --rope-fleck: #fbf3ea;
+
+  --card-back: #7c1a26;
+  --card-line: #e8b765;
+  --card-edge: #f0dcb0;
+  --glow: #ffd479;
+
+  --text: #f4f3ea;
+  --text-dim: #bdd3ca;
+  --accent: #f1c36b;
+  --accent-text: #2b1207;
+  --panel: #0e2b27;
+
+  --weather: snow;
+  --weather-color: #ffffff;
+  --weather-amount: 140;
+}

@@ -1,0 +1,36 @@
+[data-theme="cyberpunk"] {
+  --base-top: #0c0a2a;
+  --base-horizon: #6a1f86;
+  --summit-top: #071a35;
+  --summit-horizon: #c0287c;
+  --stars: 0.3;
+
+  --ridge-far: #3b1c6b;
+  --peak-light: #4b3aa0;
+  --peak-shade: #1d1550;
+  --peak-snow: #38d6e8;
+  --ridge-mid: #170f3f;
+  --ridge-near: #0a0724;
+
+  --rope: #35e0f0;
+  --rope-fleck: #ff3d9a;
+
+  --card-back: #150f3d;
+  --card-line: #ff4fa3;
+  --card-edge: #49e3f2;
+  --glow: #ff4fa3;
+
+  --text: #eef0ff;
+  --text-dim: #b3b4e6;
+  --accent: #49e3f2;
+  --accent-text: #0a0724;
+  --panel: #130d38;
+
+  --font-display: "Chakra Petch", sans-serif;
+  --font-body: "Chakra Petch", sans-serif;
+  --title-scale: 0.78;
+
+  --weather: rain;
+  --weather-color: #7feaf5;
+  --weather-amount: 90;
+}

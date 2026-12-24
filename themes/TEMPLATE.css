@@ -1,0 +1,43 @@
+/* HOW TO ADD A THEME
+   1. Copy this file and name it, for example, halloween.css
+   2. Change "halloween" on the line below to match the file name
+   3. In content/settings.js add  { id: "halloween", name: "Halloween" },
+   Delete any line you don't want to change. It falls back to Night climb. */
+
+[data-theme="halloween"] {
+  --base-top: #120b22;            /* sky at the bottom of the climb */
+  --base-horizon: #5a2f5e;
+  --summit-top: #1c0f1c;          /* sky at the top of the climb */
+  --summit-horizon: #c25a1e;
+  --stars: 0.4;                   /* 0 to 1 */
+  --backdrop-image: none;         /* or url("../images/my-sky.jpg") */
+
+  --ridge-far: #43264f;           /* mountain, far to near */
+  --peak-light: #5d3a63;
+  --peak-shade: #2b1836;
+  --peak-snow: #d9a066;
+  --ridge-mid: #1e1028;
+  --ridge-near: #0e0716;
+
+  --rope: #e8792b;
+  --rope-fleck: #2a1233;
+
+  --card-back: #2a1233;
+  --card-line: #e8792b;
+  --card-edge: #e9c9a0;
+  --glow: #ff9a3d;
+
+  --text: #f5ebe6;
+  --text-dim: #cbb5c6;
+  --accent: #f39a4a;              /* buttons and countdown */
+  --accent-text: #1e0d16;
+  --panel: #1d1027;               /* overlay background */
+
+  --font-display: "Grenze Gotisch", serif;
+  --font-body: "Grenze", Georgia, serif;
+  --title-scale: 1;               /* shrink the big title for wide fonts */
+
+  --weather: embers;              /* snow, rain, embers or none */
+  --weather-color: #ff9a3d;
+  --weather-amount: 50;           /* 0 to 200 */
+}
