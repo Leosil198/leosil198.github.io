@@ -4,7 +4,7 @@
 (() => {
   const S = Object.assign({
     title: "The Ascent", intro: "", summitText: "", timezone: "UTC", showLockedNames: true,
-    lockedCards: "facedown", cardBack: "", themes: [], defaultTheme: "night-climb", followCards: true, stages: [],
+    lockedCards: "facedown", cardBack: "", themes: [], defaultTheme: "follow", followCards: true, stages: [],
   }, window.SETTINGS);
 
   const $ = (s, el = document) => el.querySelector(s);
