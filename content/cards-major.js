@@ -29,7 +29,7 @@ addCards([
     numeral: "0",
     stage: "valley",
     reveal: "2026-12-24",
-    theme: "",
+    theme: "christmas",
     image: "",
     subtitle: "The humble beginning",
     body: [
@@ -57,14 +57,69 @@ Whatever it is, I want it to be with you, the one who lit my world up more than 
     name: "The Magician",
     numeral: "I",
     stage: "valley",
-    reveal: "2026-12-30",
-    theme: "cyberpunk",
+    reveal: "2026-12-28",
+    theme: "",
     image: "",
     subtitle: "",
     body: [
-      { text: `This card has theme: "cyberpunk", so opening it changes the whole mountain while the theme menu is set to "Follow the cards".` },
-      { heading: "A small heading" },
-      { text: `Headings split up longer cards.` },
+      { text: `
+
+
+This war can’t find an end, can it? 
+
+You look everywhere, from every perspective, at every angle, and what do you see?
+
+Nothing.
+
+A bright shining light, brighter than the brightest star, hotter than the core of the sun, consumes and scorches everything around. What is left behind? Nothing. Nothing but barren earth unfit for life, unfit to touch or taste or live in. So what use is there to build a house? What use is there to cultivate a garden with a sweet fruit if everything will be one with ashes anyway, sooner or later?
+
+So you do what you must. The light must go, there’s no other way.
+
+So you jump and punch and thrash and cry and it works. The hits deflect, the tears dry up, but the horrid abomination becomes smaller and smaller. It’s still just as bright, and it grows back, sooner or later. It bleeds and poisons and you plead for it to stop, but it doesn’t, you still find yourself among heaps of white and grey. But it does get smaller.
+
+Eventually, it’s too much. Your hands are burned, your heart is burning out and you find yourself grasping at the dry soil where any new life dies. You yearn for an embrace whose warmth becomes a burden in a world of cinders. A lush forest is sealed deep underground, you can just feel it, you can hear the rushing streams and the sings of birds and the utter silence and peace it could bring. If given enough time the plants will breach the layer of ash, and turn this place into a somber pine forest once again. It just needs some time. 
+
+But there is no time, is there? 
+
+The scorching, screaming ball of white is there and it will keep growing. It will grow until even the foundations get burned away. So you need to fight it, there’s no other way. You must spit and cry and kick and bite so it doesn’t consume everything else. But what about you? What about the bruises and the cuts and the blisters on your hands…
+
+Maybe there’s no other way, but to forget about it all, and throw yourself into the middle, and let that thing sizzle out and die quenched by your own blood.
+
+But maybe there’s another way.
+
+Maybe for but a moment, you can look over the horizon at the distant verdant tree line. Maybe you can see a beautiful elf in a black velvet dress covered by veils and shadows. Maybe you can hear the foolish, deaf tiefling jumping across the trees trying to catch up with her. Maybe you can feel the ground tremble as he finally bleeds out and they both descend into the cold and confusing underworld.
+
+The air is cold and dump there, if there’s any air at all, but a desert wanderer would consider such conditions paradise. Maybe the ephemeral streams drown out some of the screams and noises, but you can surely still hear the laughter echoing in these tunnels. You get to see the flash of golden coins falling. Smell the sulfur of a spell burning out whatever vermin decided to make a living out of hunting lost souls. Eventually even feeling an oddly delicate and warm thing wrap around your tired skin under the velvet dress. Tasting a kiss that would bring both of you onto the ground.
+
+Eventually, the sun comes back again, screaming and thrashing, even brighter than before. Your hands are still blistered, soles of feet still burned, but the blood inside you is just a little bit calmer. 
+
+So you throw another punch, scream another insult, put it in a box, but the thing grows louder and angrier, and you’re all dizzy and you wish for it all to end…
+
+So you go back to the streams again. Maybe you see a scarred lawyer dangling from the ceiling bound by a tight rope. Maybe you smell the street food from outside a garage turned into a rippers clinic. Maybe you get to just lay in silence in your bed, and do nothing but listen to the streams flowing underground and the wind howling in the distance.
+
+And then you do it again. And you punch again. And you scream again. And you let other people kick and punch the thing as well.
+
+ And eventually it’s quiet for just a second.
+
+And the thing will come back, far too soon for the forest to regrow, far too soon for the ground to become hard, let alone for the path to be built. But then you notice, that somehow you’ve found yourself so much farther than you were before, that the thing wasn’t for nothing in the end, even if just because of that. 
+
+Maybe you hoped there would be more, that there would be a small hill to climb, a small house to build, a small detour and adventure to be had. But maybe all that there is are grasses, a couple of trees and just a slim, tiny little stream running in between the grey hills. 
+
+And maybe you can grab me by the hand and we can walk down it together. Until another ball of fire dries it up and we need to extinguish it with out own bodies. Maybe the scars won’t heal to quickly and the trees won’t cover us yet, but it won’t always be that way. We came from a place where the ball of fire was high up in the sky and it burned us and shouted at us no matter what we did. Eventually we found the forest and the path, didn’t we? Eventually it all turned out to be for something, why would this time be different.
+
+But well, the sphere is growing. More than one actually. Maybe it’s better to say our goodbyes and go do what has to be done.
+
+But maybe we can stay just a little longer.
+
+We don’t have to.
+
+But we can.
+
+There is no should either way.
+
+` },
+      { quote: "Zło to Zło, Stregoborze", by: "Ravix z Czteroroga" },
+      
     ],
   },
 
