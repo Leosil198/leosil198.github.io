@@ -11,7 +11,7 @@
 
   /* Your own background picture instead of the drawn sky:
      url("../images/my-sky.jpg")  */
-  --backdrop-image: none;
+  --backdrop-image: url("../images/Path1.jpg");
 
   /* Mountain, far to near */
   --ridge-far: #2c3c69;
